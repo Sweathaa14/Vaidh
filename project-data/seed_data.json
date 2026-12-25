@@ -1,0 +1,119 @@
+
+{
+  "firms": [
+    {
+      "id": "FIRM-A",
+      "name": "Mehta & Rao Legal"
+    },
+    {
+      "id": "FIRM-B",
+      "name": "Iyer & Menon Associates"
+    }
+  ],
+  "clients": [
+    {
+      "id": "CLIENT-SAHYADRI",
+      "firm_id": "FIRM-A",
+      "name": "Sahyadri Components Private Limited"
+    },
+    {
+      "id": "CLIENT-ARAVALI",
+      "firm_id": "FIRM-A",
+      "name": "Aravali Research"
+    },
+    {
+      "id": "CLIENT-MALABAR",
+      "firm_id": "FIRM-B",
+      "name": "Malabar Trading"
+    }
+  ],
+  "matters": [
+    {
+      "id": "A-ACQ-001",
+      "firm_id": "FIRM-A",
+      "client_id": "CLIENT-SAHYADRI",
+      "name": "Sahyadri Acquisition of Kaveri Devices"
+    },
+    {
+      "id": "A-RESTRICTED-002",
+      "firm_id": "FIRM-A",
+      "client_id": "CLIENT-ARAVALI",
+      "name": "Restricted Review"
+    },
+    {
+      "id": "B-MATTER-001",
+      "firm_id": "FIRM-B",
+      "client_id": "CLIENT-MALABAR",
+      "name": "Malabar Supplier Matter"
+    }
+  ],
+  "users": [
+    {
+      "id": "A-PARTNER",
+      "name": "Maya Sen",
+      "email": "maya@mehtarao.example",
+      "role": "partner"
+    },
+    {
+      "id": "A-EDITOR-1",
+      "name": "Arjun Rao",
+      "email": "arjun@mehtarao.example",
+      "role": "editor"
+    },
+    {
+      "id": "A-EDITOR-2",
+      "name": "Nisha Verma",
+      "email": "nisha@mehtarao.example",
+      "role": "editor"
+    },
+    {
+      "id": "A-REVIEWER",
+      "name": "Kabir Das",
+      "email": "kabir@reviewer.example",
+      "role": "invited_reviewer"
+    },
+    {
+      "id": "B-MEMBER",
+      "name": "Leena Shah",
+      "email": "leena@iyermenon.example",
+      "role": "partner"
+    }
+  ],
+  "memberships": [
+    {
+      "user_id": "A-PARTNER",
+      "matter_id": "A-ACQ-001",
+      "role": "partner"
+    },
+    {
+      "user_id": "A-PARTNER",
+      "matter_id": "A-RESTRICTED-002",
+      "role": "partner"
+    },
+    {
+      "user_id": "A-EDITOR-1",
+      "matter_id": "A-ACQ-001",
+      "role": "editor"
+    },
+    {
+      "user_id": "A-EDITOR-1",
+      "matter_id": "A-RESTRICTED-002",
+      "role": "editor"
+    },
+    {
+      "user_id": "A-EDITOR-2",
+      "matter_id": "A-ACQ-001",
+      "role": "editor"
+    },
+    {
+      "user_id": "A-REVIEWER",
+      "matter_id": "A-ACQ-001",
+      "role": "invited_reviewer"
+    },
+    {
+      "user_id": "B-MEMBER",
+      "matter_id": "B-MATTER-001",
+      "role": "partner"
+    }
+  ]
+}
